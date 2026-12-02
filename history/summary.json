@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/health.hx0.dev.ico",
     "slug": "health",
     "status": "down",
-    "uptime": "85.44%",
+    "uptime": "85.43%",
     "uptimeDay": "63.66%",
-    "uptimeWeek": "66.21%",
-    "uptimeMonth": "77.28%",
-    "uptimeYear": "83.29%",
+    "uptimeWeek": "65.25%",
+    "uptimeMonth": "77.06%",
+    "uptimeYear": "83.28%",
     "time": 681,
     "timeDay": 368,
     "timeWeek": 453,
@@ -144,7 +144,7 @@
       "2026-11-26": 165,
       "2026-11-28": 692,
       "2026-11-29": 1396,
-      "2026-12-02": 162,
+      "2026-12-02": 259,
       "2026-12-01": 753
     }
   }
