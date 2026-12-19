@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/health.hx0.dev.ico",
     "slug": "health",
     "status": "down",
-    "uptime": "86.04%",
-    "uptimeDay": "56.37%",
-    "uptimeWeek": "54.17%",
-    "uptimeMonth": "61.16%",
-    "uptimeYear": "81.51%",
-    "time": 671,
-    "timeDay": 429,
-    "timeWeek": 528,
-    "timeMonth": 525,
-    "timeYear": 643,
+    "uptime": "85.95%",
+    "uptimeDay": "49.94%",
+    "uptimeWeek": "47.02%",
+    "uptimeMonth": "60.87%",
+    "uptimeYear": "81.37%",
+    "time": 670,
+    "timeDay": 47,
+    "timeWeek": 494,
+    "timeMonth": 513,
+    "timeYear": 641,
     "dailyMinutesDown": {
       "2026-01-01": 165,
       "2026-01-03": 15,
@@ -154,7 +154,8 @@
       "2026-12-16": 1141,
       "2026-12-15": 457,
       "2026-12-17": 1070,
-      "2026-12-18": 115
+      "2026-12-18": 629,
+      "2026-12-19": 207
     }
   }
 ]
