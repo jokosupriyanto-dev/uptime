@@ -4,17 +4,17 @@
     "url": "https://health.hx0.dev",
     "icon": "https://icons.duckduckgo.com/ip3/health.hx0.dev.ico",
     "slug": "health",
-    "status": "down",
-    "uptime": "85.28%",
-    "uptimeDay": "78.89%",
-    "uptimeWeek": "48.94%",
+    "status": "up",
+    "uptime": "85.23%",
+    "uptimeDay": "73.30%",
+    "uptimeWeek": "45.12%",
     "uptimeMonth": "53.44%",
-    "uptimeYear": "79.98%",
+    "uptimeYear": "79.91%",
     "time": 659,
-    "timeDay": 537,
-    "timeWeek": 399,
-    "timeMonth": 466,
-    "timeYear": 631,
+    "timeDay": 408,
+    "timeWeek": 394,
+    "timeMonth": 478,
+    "timeYear": 630,
     "dailyMinutesDown": {
       "2026-01-01": 165,
       "2026-01-03": 15,
@@ -164,7 +164,8 @@
       "2026-12-27": 655,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
-      "2026-12-28": 157
+      "2026-12-28": 304,
+      "2026-12-29": 238
     }
   }
 ]
